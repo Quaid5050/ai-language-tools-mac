@@ -31,6 +31,19 @@
 
 ## Install
 
+### Easiest: one line in Terminal (no Apple warning)
+
+Open **Terminal** (press ⌘ Space, type "Terminal"), paste this and press Return:
+
+```bash
+curl -fsSL https://ai-subtitle-translator-app.vercel.app/install.sh | bash
+```
+
+It downloads the latest release from this page, puts the app in Applications and opens it.
+Run the same line again any time to update. [Read the script](https://ai-subtitle-translator-app.vercel.app/install.sh) first if you like.
+
+### Or download the zip
+
 1. **[Download the zip](https://github.com/Quaid5050/ai-subtitle-translator-mac/releases/latest/download/AI-Subtitle-Translator-mac.zip)** and open it.
 2. Drag **AI Subtitle Translator** into your **Applications** folder.
 3. Open it. The first time, macOS may say it cannot check the app for malicious software, because the app is not yet notarized by Apple:
